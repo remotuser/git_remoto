@@ -6,6 +6,4 @@ dsd
 asd
 as
 dasd
-sdas
-asdasd
-dasasd
+
